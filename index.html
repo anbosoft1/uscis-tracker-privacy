@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — USCIS Case Status Check</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --fg: #1d1d1f;
+    --fg-secondary: #6e6e73;
+    --bg: #ffffff;
+    --accent: #0a84ff;
+    --card-bg: #f5f5f7;
+    --border: #d2d2d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #f5f5f7;
+      --fg-secondary: #a1a1a6;
+      --bg: #1d1d1f;
+      --card-bg: #2c2c2e;
+      --border: #3a3a3c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 24px 96px;
+  }
+  h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    letter-spacing: -0.02em;
+  }
+  .updated {
+    color: var(--fg-secondary);
+    font-size: 14px;
+    margin: 0 0 32px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 40px 0 12px;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 16px; }
+  ul {
+    margin: 0 0 16px;
+    padding-left: 20px;
+  }
+  li { margin-bottom: 8px; }
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin: 16px 0;
+  }
+  .card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .card p { margin: 0; color: var(--fg-secondary); font-size: 15px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: "SF Mono", Menlo, monospace;
+    background: var(--card-bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.92em;
+  }
+  footer {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--fg-secondary);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">USCIS Case Status Check &middot; Last updated May 23, 2026</p>
+
+  <p>
+    This app does not collect, store, or transmit any personal data to
+    Anbosoft LLC or any third party. Everything you put into the app stays
+    on your device.
+  </p>
+
+  <h2>What stays on your device</h2>
+  <div class="card">
+    <h3>Case data</h3>
+    <p>
+      USCIS receipt numbers, case status, and timeline data are stored
+      locally using Apple&rsquo;s SwiftData framework. They never leave
+      your device, except as USCIS requests described below.
+    </p>
+  </div>
+  <div class="card">
+    <h3>Sign-in cookies and tokens</h3>
+    <p>
+      If you sign in to my.uscis.gov inside the app, the session cookies
+      and access tokens issued by USCIS are stored locally in Apple&rsquo;s
+      Keychain. They are accessible only to this app and never sent to
+      Anbosoft LLC.
+    </p>
+  </div>
+
+  <h2>What the app sends over the network</h2>
+  <ul>
+    <li>
+      Requests to USCIS&rsquo;s public case-status endpoint
+      (<code>egov.uscis.gov</code>) containing only the receipt numbers
+      you have added to the app.
+    </li>
+    <li>
+      Requests to <code>my.uscis.gov</code> (only if you sign in) using
+      your Cloudflare and session cookies, to fetch the cases tied to
+      your USCIS account.
+    </li>
+    <li>
+      No requests to Anbosoft LLC servers. Anbosoft LLC does not operate
+      any servers that receive data from this app.
+    </li>
+  </ul>
+
+  <h2>What the app does not do</h2>
+  <ul>
+    <li>No analytics, telemetry, or crash reporting sent to Anbosoft LLC.</li>
+    <li>No advertising. No third-party SDKs that collect data.</li>
+    <li>No tracking of you across other apps or websites.</li>
+    <li>No selling or sharing of any data.</li>
+  </ul>
+
+  <h2>Required-reason API disclosures</h2>
+  <p>
+    The app uses three Apple APIs that require a declared reason, per Apple&rsquo;s
+    privacy manifest requirements:
+  </p>
+  <ul>
+    <li>
+      <strong>UserDefaults (CA92.1):</strong> to store the USCIS form
+      submission hash, which is internal app state.
+    </li>
+    <li>
+      <strong>File timestamps (C617.1):</strong> SwiftData reads file
+      metadata for its local database; the app stamps timestamps on its
+      own case records.
+    </li>
+    <li>
+      <strong>System boot time (35F9.1):</strong> Apple&rsquo;s
+      BackgroundTasks framework reads system uptime when scheduling
+      background refreshes.
+    </li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>
+    Questions or concerns about this privacy policy can be sent to
+    <a href="mailto:ai@anbosoft.net">ai@anbosoft.net</a>.
+  </p>
+
+  <footer>
+    &copy; 2026 Anbosoft LLC
+  </footer>
+</main>
+</body>
+</html>
